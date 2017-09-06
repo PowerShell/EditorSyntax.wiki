@@ -9,7 +9,7 @@
 
 **[Scopes and Tokens](Scopes-and-Tokens)**
 
-- Comment
+- [Comment](Comment)
 - String
 - Numeric constant
 - Type
