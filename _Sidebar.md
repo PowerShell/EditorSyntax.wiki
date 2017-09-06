@@ -1,1 +1,1 @@
-[Scopes and Tokens](Scopes-and-Tokens.md)
+[Scopes and Tokens](Scopes-and-Tokens)
