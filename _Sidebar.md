@@ -1,3 +1,8 @@
+**Contributing**
+
+- Prerequisites
+- Workflow
+
 **[Scopes and Tokens](Scopes-and-Tokens)**
 
 - Comment
