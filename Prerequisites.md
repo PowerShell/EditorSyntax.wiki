@@ -4,7 +4,7 @@ Development of the PowerShell syntax grammar is done using **Visual Studio Code*
 
 ## NodeJS
 
-The build script and the tests are both require NodeJS installed. After cloning the repository, running ``npm install`` in the root directory should install all the needed packages, based on information in _package.json_.
+The build script and the tests both require NodeJS installed. After cloning the repository, running ``npm install`` in the root directory should install all the needed packages, based on information in _package.json_.
 
 ## PowerShell
 
