@@ -4,7 +4,7 @@
 
 **Contributing**
 
-- Prerequisites
+- [Prerequisites](Prerequisites)
 - Workflow
 
 **[Scopes and Tokens](Scopes-and-Tokens)**
