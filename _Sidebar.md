@@ -14,7 +14,7 @@
 - Numeric constant
 - Type
 - Function
-- Commands (Cmdlet)
+- Command (Cmdlet)
 - Class
 - Enum
 - Switch
