@@ -40,4 +40,5 @@ The following scopes are assigned to block comments:
 
 ## Comment based help
 
-...
+Within any _comment_ scope, syntax highlighting rules exist for [PowerShell comment-based help](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comment_based_help).
+
