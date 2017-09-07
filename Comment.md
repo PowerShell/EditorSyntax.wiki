@@ -2,7 +2,7 @@
 
 Line comments are comments that start with the hash-character (``#``) and ends with a line-break (EOL).
 
-Example:
+###### Example
 ```PowerShell
 # This is a line comment
 Write-Host 'Hello World!' #This is also a line comment!
@@ -21,7 +21,8 @@ The hash-character is given the **punctuation.definition.comment** scope, while 
 
 Block comments start with ``<#`` and ends with ``#>``. Everything between these two markers are considered a comment.
 
-Example:
+###### Example
+
 ```PowerShell
 <#
     This is a block comment.
