@@ -38,7 +38,7 @@ The following scopes are assigned to block comments:
 
 ``<#`` and ``#>`` are assigned the **punctuation.definition.comment** scope, and everything inbetween is given the **comment.block** scope.
 
-## Comment based help
+## Comment-based help
 
 Within any _comment_ scope, syntax highlighting rules exist for [PowerShell comment-based help](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comment_based_help).
 
@@ -52,7 +52,7 @@ Within any _comment_ scope, syntax highlighting rules exist for [PowerShell comm
 ```
 #### Scopes
 
-The following scopes are assigned to comment based help:
+The following scopes are assigned to comment-based help:
 
 - keyword.operator.documentation
 - comment.block.documentation
