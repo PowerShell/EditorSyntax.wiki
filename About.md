@@ -1,1 +1,3 @@
-About the PowerShell Editor Syntax project!
+This project establishes the central development and maintenance of syntax definition files for the PowerShell language used by editors that leverage the TextMate language grammar format.
+
+The idea is that editor extensions that add PowerShell syntax highlighting can all get the grammar rules from one central repository; this makes maintaining the syntax rules easier, as well as give a more uniform experience across different editors.
