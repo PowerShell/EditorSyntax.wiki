@@ -32,3 +32,6 @@ Double quoted strings starts and ends with the double quote character. Unlike si
 
 "Hello $user!"
 ```
+
+## Escape Characters
+
