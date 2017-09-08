@@ -35,3 +35,13 @@ Double quoted strings starts and ends with the double quote character. Unlike si
 
 ## Escape Characters
 
+|Escape Sequence|Special Character|
+|---|---|
+|`` `0``|Null|
+|`` `a``|Alert|
+|`` `b``|Backspace|
+|`` `f``|Form feed|
+|`` `n``|New line|
+|`` `r``|Carriage return|
+|`` `t``|Horizontal tab|
+|`` `v``|Vertical tab|
