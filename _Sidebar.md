@@ -10,7 +10,7 @@
 **[Scopes and Tokens](Scopes-and-Tokens)**
 
 - [Comment](Comment)
-- String
+- [String](String)
 - Numeric constant
 - Type
 - Function
