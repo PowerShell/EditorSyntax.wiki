@@ -8,6 +8,7 @@
 
 - [Prerequisites](Prerequisites)
 - Workflow
+- Tests
 
 **[Scopes and Tokens](Scopes-and-Tokens)**
 
