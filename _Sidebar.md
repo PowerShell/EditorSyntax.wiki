@@ -11,7 +11,7 @@
 
 - [Comment](Comment)
 - [String](String)
-- Numeric constant
+- [Numeric constant](Numeric-constant)
 - Type
 - Function
 - Command (Cmdlet)
