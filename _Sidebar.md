@@ -25,4 +25,4 @@
 - Subexpression
 - Control
 - Variable
-- Operator
+- [Operator](Operator)
