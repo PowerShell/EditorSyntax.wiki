@@ -4,7 +4,7 @@
 
 **Use**
 
-**Contributing**
+**[Contributing](Contributing)**
 
 - [Prerequisites](Prerequisites)
 - Workflow
