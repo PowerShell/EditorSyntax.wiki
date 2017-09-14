@@ -4,3 +4,4 @@ Please read the following pages for more information:
 
 - [Prerequisites](Prerequisites)
 - Workflow
+- Tests
