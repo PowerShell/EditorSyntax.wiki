@@ -76,3 +76,96 @@ List of assignment operators:
 
 The following scope are assigned to assignment operators:
 - keyword.operator.assignment
+
+## Logical NOT
+
+List of logical NOT operators:
+- ``-not``
+- ``!``
+
+#### Scopes
+
+The following scope are assigned to logical NOT operators:
+- keyword.operator.unary.logical-not
+
+## Multiplicative
+
+List of multiplicative operators:
+- ``*``
+- ``%``
+
+#### Scopes
+
+The following scope are assigned to multiplicative operators:
+- keyword.operator.multiplicative
+
+## Increment
+
+List of increment operators:
+- ``++``
+
+#### Scopes
+
+The following scope are assigned to increment operators:
+- keyword.operator.increment
+
+## Decrement
+
+List of decrement operators:
+- ``++``
+
+#### Scopes
+
+The following scope are assigned to decrement operators:
+- keyword.operator.decrement
+
+## Unary plus
+
+List of unary plus operators:
+- ``+``
+
+#### Scopes
+
+The following scope are assigned to unary plus operators:
+- keyword.operator.unary-plus
+
+## Unary minus
+
+List of unary minus operators:
+- ``-``
+
+#### Scopes
+
+The following scope are assigned to unary minus operators:
+- keyword.operator.unary-minus
+
+## Additive
+
+List of additive operators:
+- ``+``
+- ``-``
+
+#### Scopes
+
+The following scopes are assigned to additive operators:
+- keyword.operator.additive
+
+## Range
+
+List of range operators:
+- ``..``
+
+#### Scopes
+
+The following scopes are assigned to range operators:
+- keyword.operator.range
+
+## Command invocation (call)
+
+List of call operators:
+- ``&``
+
+#### Scopes
+
+The following scopes are assigned to call operators
+- keyword.operator.other
