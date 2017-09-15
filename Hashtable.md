@@ -12,4 +12,4 @@ $myHashTable = @{
 
 ### Scopes
 
-``${`` and ``}`` are scoped as **punctuation.section.braces.begin** and **punctuation.section.braces.end** respectively. The whole hashtable are give the scope of **meta.hashtable** and all the syntax rules are included within the braces.
+``@{`` and ``}`` are scoped as **punctuation.section.braces.begin** and **punctuation.section.braces.end** respectively. The whole hashtable are give the scope of **meta.hashtable** and all the syntax rules are included within the braces.
