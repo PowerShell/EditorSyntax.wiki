@@ -22,7 +22,7 @@
 - Enum
 - Switch
 - Array
-- Hashtable
+- [Hashtable](Hashtable)
 - Subexpression
 - Control
 - Variable
