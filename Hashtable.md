@@ -1,6 +1,6 @@
 A hashtable starts with ``@{`` and ends with ``}``
 
-##### Example:
+###### Example
 
 ```powershell
 $myHashTable = @{
