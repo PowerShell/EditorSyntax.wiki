@@ -1,3 +1,9 @@
+- **[Comparison](#comparison)**
+- **[Bitwise](#bitwise)**
+- **[Logical](#logical)**
+- **[Format](#format)**
+- **[Assignment](#assignment)**
+
 ## Comparison
 
 Comparison operators are used to compare values and test conditions.
