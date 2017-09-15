@@ -3,6 +3,15 @@
 - **[Logical](#logical)**
 - **[Format](#format)**
 - **[Assignment](#assignment)**
+- **[Logical NOT](#logical-not)**
+- **[Multiplicative](#multiplicative)**
+- **[Increment](#increment)**
+- **[Decrement](#decrement)**
+- **[Unary plus](#unary-plus)**
+- **[Unary minus](#unary-minus)**
+- **[Additive](#additive)**
+- **[Range](#range)**
+- **[Command invocation (call)](#command-invocation-call)**
 
 ## Comparison
 
